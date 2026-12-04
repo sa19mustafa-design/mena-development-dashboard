@@ -2,7 +2,7 @@
 
 **Does prosperity bring democracy?** This project tests that question across **21 Middle East and North Africa (MENA) countries from 1990 to 2025**, using **29 indicators** from the World Bank, UNDP, V-Dem and Freedom House.
 
-🔗 **[Interactive Tableau dashboard](https://public.tableau.com/app/profile/mustafa.saqib/viz/MENADevelopmentandGovernanceDashboard)** · **[Full report (PDF)](https://drive.google.com/file/d/1rwwQRjtvw_o3ClhwN2dI2O0l74LQn4hB/view?usp=sharing)** · **[Project page](https://sites.google.com/msqb.net/mustafa-saqib/data-analytics/projects/mena-development-dashboard)**
+🔗 **[Interactive Tableau dashboard](https://public.tableau.com/app/profile/mustafa.saqib/viz/MENADevelopmentandGovernanceDashboard)** · **[Full report (PDF)](https://drive.google.com/file/d/1rwwQRjtvw_o3ClhwN2dI2O0l74LQn4hB/view?usp=sharing)** · **[Project page](https://www.msqb.net/data-analytics/projects/mena-development-dashboard)**
 
 ---
 
@@ -76,6 +76,6 @@ Python (pandas, requests) · Tableau Public · Excel · Spearman correlation ana
 ## Author
 
 **Mustafa Saqib, LL.M., Ph.D.**: Visiting Scholar, Rutgers University–Camden
-[Website](https://sites.google.com/msqb.net/mustafa-saqib) · [Tableau Public](https://public.tableau.com/app/profile/mustafa.saqib)
+[Website](https://www.msqb.net) · [Tableau Public](https://public.tableau.com/app/profile/mustafa.saqib)
 
 *Data are © their respective providers and are used under their terms; see each source for licensing.*
